@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @MarioDutyFNF, you can call me SMG6
 - 👀 I’m interested in programming, sprite making, music
-- 🌱 I’m currently learning Rust
-- 💞️ I’m looking to collaborate on ...
+- 🌱 I’m currently learning Rust, Python, C++
+- 💞️ I’m collaborating with Drayquifurry4
 - 📫 How to reach me ...
 - 😄 Pronouns: he/him
 - ⚡ Fun fact: ...
